@@ -42,3 +42,8 @@ TSPLIB files with `EDGE_WEIGHT_TYPE` of `EUC_2D` (berlin52, kroA100, ch150), `AT
 | ch150 | 6528 | 6549 | 6612.9 | 1.30% |
 
 Full results are in `benchmark_runs.csv`, `benchmark_summary.csv`, `parameter_study.csv` and `best_tours.json`.
+
+
+## References
+https://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/
+
